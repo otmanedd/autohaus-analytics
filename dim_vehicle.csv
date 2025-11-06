@@ -1,0 +1,5 @@
+vehicle_id,model,brand,category
+1,"Model S",Tesla,EV
+2,"Model 3",Tesla,EV
+3,"Model X",Tesla,EV
+4,"Model Y",Tesla,EV

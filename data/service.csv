@@ -1,0 +1,6 @@
+service_id,customer_id,service_type,cost,service_date
+1,1,Inspektion,200,2024-03-01
+2,2,Reparatur,1500,2024-04-12
+3,3,Inspektion,220,2024-07-01
+4,1,Software Update,0,2024-08-05
+5,4,Reifenwechsel,120,2024-05-15

@@ -1,0 +1,6 @@
+customer_id,name,email,city,signup_date
+1,Anna Müller,anna.mueller@example.com,Berlin,2024-01-10
+2,Ben Schmidt,ben.schmidt@example.com,Hamburg,2023-11-05
+3,Cem Kaya,cem.kaya@example.com,München,2024-03-22
+4,Daniela Weber,daniela.weber@example.com,Frankfurt,2022-08-15
+5,Elena Fischer,elena.fischer@example.com,Berlin,2024-06-01

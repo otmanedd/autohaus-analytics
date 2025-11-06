@@ -1,0 +1,7 @@
+sale_id,customer_id,vehicle_model,price,sale_date
+1,1,Model S,75000,2024-02-11
+2,2,Model 3,42000,2024-03-05
+3,1,Model X,90000,2024-07-20
+4,3,Model Y,48000,2024-06-15
+5,4,Model 3,41500,2024-05-10
+6,5,Model S,76000,2024-09-01
